@@ -10,7 +10,7 @@ import re
 import threading
 import signal
 
-TOKEN = "8870875386:AAGT7WleN3s6dONZbY_I71u_Z1Qx9nh0b4Q"
+TOKEN = "your bot token"
 ADMIN_ID = 8550606482
 
 bot = telebot.TeleBot(TOKEN)
